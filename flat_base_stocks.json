@@ -1,65 +1,100 @@
 [
     {
-        "code": "001800",
-        "name": "오리온홀딩스",
-        "std_ratio": 0.3,
-        "current_price": 22550,
-        "update_date": "2026-11-27"
+        "code": "000270",
+        "name": "기아",
+        "std_ratio": 0.43,
+        "current_price": 97900,
+        "update_date": "2026-12-04"
     },
     {
-        "code": "004990",
-        "name": "롯데지주",
-        "std_ratio": 0.68,
-        "current_price": 21700,
-        "update_date": "2026-11-27"
+        "code": "001450",
+        "name": "현대해상",
+        "std_ratio": 0.69,
+        "current_price": 35600,
+        "update_date": "2026-12-04"
     },
     {
-        "code": "009240",
-        "name": "한샘",
-        "std_ratio": 0.65,
-        "current_price": 30500,
-        "update_date": "2026-11-27"
+        "code": "005830",
+        "name": "DB손해보험",
+        "std_ratio": 0.63,
+        "current_price": 164500,
+        "update_date": "2026-12-04"
+    },
+    {
+        "code": "007310",
+        "name": "오뚜기",
+        "std_ratio": 0.51,
+        "current_price": 291000,
+        "update_date": "2026-12-04"
     },
     {
         "code": "011810",
         "name": "STX",
         "std_ratio": 0.0,
         "current_price": 18360,
-        "update_date": "2026-11-27"
+        "update_date": "2026-12-04"
     },
     {
-        "code": "017670",
-        "name": "SK텔레콤",
-        "std_ratio": 0.63,
-        "current_price": 65600,
-        "update_date": "2026-11-27"
+        "code": "014820",
+        "name": "동원시스템즈",
+        "std_ratio": 0.68,
+        "current_price": 20400,
+        "update_date": "2026-12-04"
+    },
+    {
+        "code": "015710",
+        "name": "코콤",
+        "std_ratio": 0.61,
+        "current_price": 2645,
+        "update_date": "2026-12-04"
+    },
+    {
+        "code": "021240",
+        "name": "코웨이",
+        "std_ratio": 0.57,
+        "current_price": 99600,
+        "update_date": "2026-12-04"
     },
     {
         "code": "024110",
         "name": "기업은행",
-        "std_ratio": 0.56,
-        "current_price": 18650,
-        "update_date": "2026-11-27"
+        "std_ratio": 0.31,
+        "current_price": 18870,
+        "update_date": "2026-12-04"
     },
     {
         "code": "026960",
         "name": "동서",
+        "std_ratio": 0.62,
+        "current_price": 25850,
+        "update_date": "2026-12-04"
+    },
+    {
+        "code": "030200",
+        "name": "KT",
+        "std_ratio": 0.38,
+        "current_price": 44350,
+        "update_date": "2026-12-04"
+    },
+    {
+        "code": "071320",
+        "name": "지역난방공사",
+        "std_ratio": 0.48,
+        "current_price": 64700,
+        "update_date": "2026-12-04"
+    },
+    {
+        "code": "097950",
+        "name": "CJ제일제당",
         "std_ratio": 0.55,
-        "current_price": 26200,
-        "update_date": "2026-11-27"
+        "current_price": 188500,
+        "update_date": "2026-12-04"
     },
     {
-        "code": "035250",
-        "name": "강원랜드",
-        "std_ratio": 0.45,
-        "current_price": 14010,
-        "update_date": "2026-11-27"
-    },
-    {
-        "code": "036460",
-        "name": "한국가스공사",
-        "std_ratio": 0.63,
-        "current_price": 35600,
-        "update_date": "2026-11-27"
+        "code": "271560",
+        "name": "오리온",
+        "std_ratio": 0.38,
+        "current_price": 113800,
+        "update_date": "2026-12-04"
     }
 ]
