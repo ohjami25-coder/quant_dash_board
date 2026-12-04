@@ -2,24 +2,24 @@
     {
         "code": "006360",
         "name": "GS건설",
-        "u_score": 42.09,
-        "current_price": 31100,
+        "u_score": 42.42,
+        "current_price": 31400,
         "ma_status": "Bullish(5>20)",
         "update_date": "2026-12-04"
     },
     {
         "code": "007660",
         "name": "이수페타시스",
-        "u_score": 40.2,
-        "current_price": 76800,
+        "u_score": 40.77,
+        "current_price": 78100,
         "ma_status": "Bullish(5>20)",
         "update_date": "2026-12-04"
     },
     {
         "code": "012750",
         "name": "에스원",
-        "u_score": 41.57,
-        "current_price": 106000,
+        "u_score": 42.22,
+        "current_price": 106700,
         "ma_status": "Bullish(5>20)",
         "update_date": "2026-12-04"
     },
@@ -34,8 +34,8 @@
     {
         "code": "028050",
         "name": "삼성E&A",
-        "u_score": 41.04,
-        "current_price": 66200,
+        "u_score": 41.59,
+        "current_price": 67100,
         "ma_status": "Bullish(5>20)",
         "update_date": "2026-12-04"
     },
@@ -50,16 +50,16 @@
     {
         "code": "138930",
         "name": "BNK금융지주",
-        "u_score": 51.65,
-        "current_price": 13000,
+        "u_score": 52.76,
+        "current_price": 13160,
         "ma_status": "Bullish(5>20)",
         "update_date": "2026-12-04"
     },
     {
         "code": "185750",
         "name": "종근당",
-        "u_score": 52.7,
-        "current_price": 61900,
+        "u_score": 53.07,
+        "current_price": 62300,
         "ma_status": "Bullish(5>20)",
         "update_date": "2026-12-04"
     }
