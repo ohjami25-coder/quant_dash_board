@@ -1,66 +1,50 @@
 [
     {
-        "code": "006360",
-        "name": "GS건설",
-        "u_score": 42.42,
-        "current_price": 31400,
+        "code": "051900",
+        "name": "LG생활건강",
+        "u_score": 47.02,
+        "current_price": 253000,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
+        "update_date": "2026-12-11"
     },
     {
-        "code": "007660",
-        "name": "이수페타시스",
-        "u_score": 40.77,
-        "current_price": 78100,
+        "code": "090430",
+        "name": "아모레퍼시픽",
+        "u_score": 40.48,
+        "current_price": 142700,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
+        "update_date": "2026-12-11"
     },
     {
-        "code": "012750",
-        "name": "에스원",
-        "u_score": 42.22,
-        "current_price": 106700,
+        "code": "145020",
+        "name": "휴젤",
+        "u_score": 54.88,
+        "current_price": 211500,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
+        "update_date": "2026-12-11"
     },
     {
-        "code": "024110",
-        "name": "기업은행",
-        "u_score": 47.28,
-        "current_price": 18870,
+        "code": "161390",
+        "name": "한국타이어앤테크놀로지",
+        "u_score": 54.66,
+        "current_price": 61300,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
+        "update_date": "2026-12-11"
     },
     {
-        "code": "028050",
-        "name": "삼성E&A",
-        "u_score": 41.59,
-        "current_price": 67100,
+        "code": "241710",
+        "name": "코스메카코리아",
+        "u_score": 43.33,
+        "current_price": 115700,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
+        "update_date": "2026-12-11"
     },
     {
-        "code": "078930",
-        "name": "GS",
-        "u_score": 50.51,
-        "current_price": 80000,
+        "code": "293490",
+        "name": "카카오게임즈",
+        "u_score": 62.68,
+        "current_price": 12720,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
-    },
-    {
-        "code": "138930",
-        "name": "BNK금융지주",
-        "u_score": 52.76,
-        "current_price": 13160,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
-    },
-    {
-        "code": "185750",
-        "name": "종근당",
-        "u_score": 53.07,
-        "current_price": 62300,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-04"
+        "update_date": "2026-12-11"
     }
 ]
