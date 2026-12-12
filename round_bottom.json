@@ -2,49 +2,33 @@
     {
         "code": "051900",
         "name": "LG생활건강",
-        "u_score": 47.02,
-        "current_price": 253000,
+        "u_score": 46.8,
+        "current_price": 252500,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "090430",
-        "name": "아모레퍼시픽",
-        "u_score": 40.48,
-        "current_price": 142700,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-11"
+        "update_date": "2026-12-12"
     },
     {
         "code": "145020",
         "name": "휴젤",
-        "u_score": 54.88,
-        "current_price": 211500,
+        "u_score": 54.94,
+        "current_price": 210000,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "161390",
-        "name": "한국타이어앤테크놀로지",
-        "u_score": 54.66,
-        "current_price": 61300,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-11"
+        "update_date": "2026-12-12"
     },
     {
         "code": "241710",
         "name": "코스메카코리아",
-        "u_score": 43.33,
-        "current_price": 115700,
+        "u_score": 44.51,
+        "current_price": 116800,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-11"
+        "update_date": "2026-12-12"
     },
     {
         "code": "293490",
         "name": "카카오게임즈",
-        "u_score": 62.68,
-        "current_price": 12720,
+        "u_score": 63.21,
+        "current_price": 12950,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-11"
+        "update_date": "2026-12-12"
     }
 ]

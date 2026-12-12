@@ -3,413 +3,378 @@
         "code": "000080",
         "name": "하이트진로",
         "bottom_diff": 1.14,
-        "current_price": 16630,
-        "update_date": "2026-12-11"
+        "current_price": 16600,
+        "update_date": "2026-12-12"
     },
     {
         "code": "000120",
         "name": "CJ대한통운",
         "bottom_diff": 1.77,
-        "current_price": 73850,
-        "update_date": "2026-12-11"
+        "current_price": 73400,
+        "update_date": "2026-12-12"
     },
     {
         "code": "001680",
         "name": "대상",
         "bottom_diff": 0.38,
-        "current_price": 16680,
-        "update_date": "2026-12-11"
+        "current_price": 16590,
+        "update_date": "2026-12-12"
     },
     {
         "code": "001800",
         "name": "오리온홀딩스",
         "bottom_diff": 4.21,
-        "current_price": 26100,
-        "update_date": "2026-12-11"
+        "current_price": 25750,
+        "update_date": "2026-12-12"
     },
     {
         "code": "002030",
         "name": "아세아",
         "bottom_diff": 2.94,
-        "current_price": 187400,
-        "update_date": "2026-12-11"
+        "current_price": 182400,
+        "update_date": "2026-12-12"
     },
     {
         "code": "003030",
         "name": "세아제강지주",
         "bottom_diff": 4.99,
-        "current_price": 128400,
-        "update_date": "2026-12-11"
+        "current_price": 126500,
+        "update_date": "2026-12-12"
     },
     {
         "code": "003240",
         "name": "태광산업",
         "bottom_diff": 4.81,
-        "current_price": 1043000,
-        "update_date": "2026-12-11"
+        "current_price": 1051000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "003490",
         "name": "대한항공",
         "bottom_diff": 3.36,
-        "current_price": 31850,
-        "update_date": "2026-12-11"
+        "current_price": 32100,
+        "update_date": "2026-12-12"
     },
     {
         "code": "004000",
         "name": "롯데정밀화학",
         "bottom_diff": 2.83,
-        "current_price": 31975,
-        "update_date": "2026-12-11"
+        "current_price": 31450,
+        "update_date": "2026-12-12"
     },
     {
         "code": "004020",
         "name": "현대제철",
         "bottom_diff": 2.11,
-        "current_price": 30900,
-        "update_date": "2026-12-11"
+        "current_price": 29950,
+        "update_date": "2026-12-12"
     },
     {
         "code": "004990",
         "name": "롯데지주",
         "bottom_diff": 4.45,
-        "current_price": 27100,
-        "update_date": "2026-12-11"
+        "current_price": 27250,
+        "update_date": "2026-12-12"
     },
     {
         "code": "005830",
         "name": "DB손해보험",
         "bottom_diff": 1.44,
-        "current_price": 168700,
-        "update_date": "2026-12-11"
+        "current_price": 165000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "006040",
         "name": "동원산업",
         "bottom_diff": 3.77,
-        "current_price": 35000,
-        "update_date": "2026-12-11"
+        "current_price": 34650,
+        "update_date": "2026-12-12"
     },
     {
         "code": "006650",
         "name": "대한유화",
         "bottom_diff": 1.39,
-        "current_price": 86100,
-        "update_date": "2026-12-11"
+        "current_price": 85400,
+        "update_date": "2026-12-12"
     },
     {
         "code": "007070",
         "name": "GS리테일",
         "bottom_diff": 0.49,
-        "current_price": 22150,
-        "update_date": "2026-12-11"
+        "current_price": 21950,
+        "update_date": "2026-12-12"
     },
     {
         "code": "007310",
         "name": "오뚜기",
         "bottom_diff": 3.55,
-        "current_price": 306500,
-        "update_date": "2026-12-11"
+        "current_price": 307500,
+        "update_date": "2026-12-12"
     },
     {
         "code": "008730",
         "name": "율촌화학",
         "bottom_diff": 3.58,
-        "current_price": 8830,
-        "update_date": "2026-12-11"
+        "current_price": 8740,
+        "update_date": "2026-12-12"
     },
     {
         "code": "009970",
         "name": "영원무역홀딩스",
         "bottom_diff": 4.2,
-        "current_price": 176000,
-        "update_date": "2026-12-11"
+        "current_price": 170500,
+        "update_date": "2026-12-12"
     },
     {
         "code": "011170",
         "name": "롯데케미칼",
         "bottom_diff": 3.14,
-        "current_price": 48950,
-        "update_date": "2026-12-11"
+        "current_price": 49300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "011210",
         "name": "현대위아",
         "bottom_diff": 4.51,
-        "current_price": 51300,
-        "update_date": "2026-12-11"
+        "current_price": 51000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "012750",
         "name": "에스원",
         "bottom_diff": 0.59,
-        "current_price": 104100,
-        "update_date": "2026-12-11"
+        "current_price": 104000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "015760",
         "name": "한국전력",
         "bottom_diff": 3.22,
-        "current_price": 26650,
-        "update_date": "2026-12-11"
+        "current_price": 27050,
+        "update_date": "2026-12-12"
     },
     {
         "code": "017670",
         "name": "SK텔레콤",
         "bottom_diff": 4.5,
-        "current_price": 71800,
-        "update_date": "2026-12-11"
+        "current_price": 72300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "021240",
         "name": "코웨이",
         "bottom_diff": 0.41,
-        "current_price": 105900,
-        "update_date": "2026-12-11"
+        "current_price": 107800,
+        "update_date": "2026-12-12"
     },
     {
         "code": "023530",
         "name": "롯데쇼핑",
         "bottom_diff": 1.96,
-        "current_price": 81000,
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "024110",
-        "name": "기업은행",
-        "bottom_diff": 2.28,
-        "current_price": 19090,
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "030000",
-        "name": "제일기획",
-        "bottom_diff": 4.81,
-        "current_price": 19320,
-        "update_date": "2026-12-11"
+        "current_price": 80300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "032640",
         "name": "LG유플러스",
         "bottom_diff": 3.06,
-        "current_price": 15610,
-        "update_date": "2026-12-11"
+        "current_price": 15460,
+        "update_date": "2026-12-12"
     },
     {
         "code": "034220",
         "name": "LG디스플레이",
         "bottom_diff": 4.95,
-        "current_price": 6870,
-        "update_date": "2026-12-11"
+        "current_price": 6940,
+        "update_date": "2026-12-12"
     },
     {
         "code": "034310",
         "name": "nice지주",
         "bottom_diff": 3.07,
-        "current_price": 12250,
-        "update_date": "2026-12-11"
+        "current_price": 12380,
+        "update_date": "2026-12-12"
     },
     {
         "code": "036460",
         "name": "한국가스공사",
         "bottom_diff": 0.28,
-        "current_price": 36600,
-        "update_date": "2026-12-11"
+        "current_price": 36750,
+        "update_date": "2026-12-12"
     },
     {
         "code": "036830",
         "name": "솔브레인홀딩스",
         "bottom_diff": 2.27,
-        "current_price": 35900,
-        "update_date": "2026-12-11"
+        "current_price": 36300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "051900",
         "name": "LG생활건강",
         "bottom_diff": 2.14,
-        "current_price": 253000,
-        "update_date": "2026-12-11"
+        "current_price": 252500,
+        "update_date": "2026-12-12"
     },
     {
         "code": "055550",
         "name": "신한지주",
         "bottom_diff": 3.51,
-        "current_price": 88500,
-        "update_date": "2026-12-11"
+        "current_price": 86700,
+        "update_date": "2026-12-12"
     },
     {
         "code": "066970",
         "name": "엘앤에프",
         "bottom_diff": 1.36,
-        "current_price": 78200,
-        "update_date": "2026-12-11"
+        "current_price": 77200,
+        "update_date": "2026-12-12"
     },
     {
         "code": "067160",
         "name": "SOOP",
         "bottom_diff": 3.41,
-        "current_price": 35500,
-        "update_date": "2026-12-11"
+        "current_price": 34950,
+        "update_date": "2026-12-12"
     },
     {
         "code": "069620",
         "name": "대웅제약",
         "bottom_diff": 0.55,
-        "current_price": 97000,
-        "update_date": "2026-12-11"
+        "current_price": 95200,
+        "update_date": "2026-12-12"
     },
     {
         "code": "071320",
         "name": "지역난방공사",
         "bottom_diff": 4.81,
-        "current_price": 66900,
-        "update_date": "2026-12-11"
+        "current_price": 66500,
+        "update_date": "2026-12-12"
     },
     {
         "code": "073240",
         "name": "금호타이어",
         "bottom_diff": 0.51,
-        "current_price": 5160,
-        "update_date": "2026-12-11"
+        "current_price": 5070,
+        "update_date": "2026-12-12"
     },
     {
         "code": "082800",
         "name": "비보존제약",
         "bottom_diff": 3.19,
-        "current_price": 2910,
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "086790",
-        "name": "하나금융지주",
-        "bottom_diff": 0.59,
-        "current_price": 120800,
-        "update_date": "2026-12-11"
+        "current_price": 2945,
+        "update_date": "2026-12-12"
     },
     {
         "code": "095660",
         "name": "네오위즈",
         "bottom_diff": 1.37,
-        "current_price": 16060,
-        "update_date": "2026-12-11"
+        "current_price": 16000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "105560",
         "name": "KB금융",
         "bottom_diff": 0.62,
-        "current_price": 148550,
-        "update_date": "2026-12-11"
+        "current_price": 146300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "111770",
         "name": "영원무역",
         "bottom_diff": 2.36,
-        "current_price": 73900,
-        "update_date": "2026-12-11"
+        "current_price": 72300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "120110",
         "name": "코오롱인더",
         "bottom_diff": 4.92,
-        "current_price": 36550,
-        "update_date": "2026-12-11"
+        "current_price": 36300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "138930",
         "name": "BNK금융지주",
         "bottom_diff": 2.44,
-        "current_price": 13340,
-        "update_date": "2026-12-11"
+        "current_price": 13150,
+        "update_date": "2026-12-12"
     },
     {
         "code": "139480",
         "name": "이마트",
         "bottom_diff": 3.22,
-        "current_price": 73700,
-        "update_date": "2026-12-11"
+        "current_price": 73800,
+        "update_date": "2026-12-12"
     },
     {
         "code": "145020",
         "name": "휴젤",
         "bottom_diff": 0.99,
-        "current_price": 211500,
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "161390",
-        "name": "한국타이어앤테크놀로지",
-        "bottom_diff": 4.26,
-        "current_price": 61300,
-        "update_date": "2026-12-11"
+        "current_price": 210000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "192080",
         "name": "더블유게임즈",
         "bottom_diff": 4.14,
-        "current_price": 59600,
-        "update_date": "2026-12-11"
+        "current_price": 59300,
+        "update_date": "2026-12-12"
     },
     {
         "code": "207940",
         "name": "삼성바이오로직스",
         "bottom_diff": 1.24,
-        "current_price": 1464000,
-        "update_date": "2026-12-11"
+        "current_price": 1449000,
+        "update_date": "2026-12-12"
     },
     {
         "code": "215200",
         "name": "메가스터디교육",
         "bottom_diff": 0.0,
-        "current_price": 42100,
-        "update_date": "2026-12-11"
+        "current_price": 41350,
+        "update_date": "2026-12-12"
     },
     {
         "code": "251270",
         "name": "넷마블",
         "bottom_diff": 1.99,
-        "current_price": 32275,
-        "update_date": "2026-12-11"
+        "current_price": 31750,
+        "update_date": "2026-12-12"
     },
     {
         "code": "271560",
         "name": "오리온",
         "bottom_diff": 0.88,
-        "current_price": 119400,
-        "update_date": "2026-12-11"
+        "current_price": 118800,
+        "update_date": "2026-12-12"
     },
     {
         "code": "280360",
         "name": "롯데웰푸드",
         "bottom_diff": 2.72,
-        "current_price": 147000,
-        "update_date": "2026-12-11"
+        "current_price": 149400,
+        "update_date": "2026-12-12"
     },
     {
         "code": "293490",
         "name": "카카오게임즈",
         "bottom_diff": 2.88,
-        "current_price": 12720,
-        "update_date": "2026-12-11"
-    },
-    {
-        "code": "302440",
-        "name": "SK바이오사이언스",
-        "bottom_diff": 2.73,
-        "current_price": 38550,
-        "update_date": "2026-12-11"
+        "current_price": 12950,
+        "update_date": "2026-12-12"
     },
     {
         "code": "373220",
         "name": "LG에너지솔루션",
         "bottom_diff": 3.92,
         "current_price": 335000,
-        "update_date": "2026-12-11"
+        "update_date": "2026-12-12"
     },
     {
         "code": "375500",
         "name": "DL이앤씨",
         "bottom_diff": 4.59,
-        "current_price": 48950,
-        "update_date": "2026-12-11"
+        "current_price": 48750,
+        "update_date": "2026-12-12"
     }
 ]
