@@ -1,100 +1,156 @@
 [
     {
-        "code": "000120",
-        "name": "CJ대한통운",
-        "std_ratio": 0.51,
-        "current_price": 73400,
-        "update_date": "2026-12-12"
+        "code": "002840",
+        "name": "미원상사",
+        "std_ratio": 0.68,
+        "current_price": 141200,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "007070",
-        "name": "GS리테일",
-        "std_ratio": 0.6,
-        "current_price": 21950,
-        "update_date": "2026-12-12"
+        "code": "006280",
+        "name": "녹십자",
+        "std_ratio": 0.52,
+        "current_price": 122100,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "010820",
-        "name": "퍼스텍",
-        "std_ratio": 0.44,
-        "current_price": 4385,
-        "update_date": "2026-12-12"
+        "code": "009520",
+        "name": "포스코엠텍",
+        "std_ratio": 0.57,
+        "current_price": 11750,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "010820",
-        "name": "퍼스텍",
-        "std_ratio": 0.44,
-        "current_price": 4385,
-        "update_date": "2026-12-12"
+        "code": "009830",
+        "name": "한화솔루션",
+        "std_ratio": 0.67,
+        "current_price": 22550,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "010130",
+        "name": "고려아연",
+        "std_ratio": 0.46,
+        "current_price": 975000,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "011790",
+        "name": "SKC",
+        "std_ratio": 0.68,
+        "current_price": 69100,
+        "update_date": "2026-12-17"
     },
     {
         "code": "011810",
         "name": "STX",
         "std_ratio": 0.0,
         "current_price": 18360,
-        "update_date": "2026-12-12"
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "014820",
+        "name": "동원시스템즈",
+        "std_ratio": 0.59,
+        "current_price": 21850,
+        "update_date": "2026-12-17"
     },
     {
         "code": "015710",
         "name": "코콤",
-        "std_ratio": 0.4,
-        "current_price": 2720,
-        "update_date": "2026-12-12"
+        "std_ratio": 0.5,
+        "current_price": 2760,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "033780",
-        "name": "KT&G",
+        "code": "017670",
+        "name": "SK텔레콤",
+        "std_ratio": 0.15,
+        "current_price": 72300,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "018880",
+        "name": "한온시스템",
+        "std_ratio": 0.25,
+        "current_price": 3565,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "033100",
+        "name": "제룡전기",
         "std_ratio": 0.62,
-        "current_price": 167000,
-        "update_date": "2026-12-12"
+        "current_price": 39100,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "051600",
-        "name": "한전KPS",
-        "std_ratio": 0.65,
-        "current_price": 35750,
-        "update_date": "2026-12-12"
+        "code": "033320",
+        "name": "제이씨현",
+        "std_ratio": 0.63,
+        "current_price": 2810,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "083650",
-        "name": "비에이치아이",
+        "code": "033500",
+        "name": "동성화인텍",
         "std_ratio": 0.57,
-        "current_price": 37850,
-        "update_date": "2026-12-12"
+        "current_price": 12430,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "097950",
-        "name": "CJ제일제당",
-        "std_ratio": 0.47,
-        "current_price": 189700,
-        "update_date": "2026-12-12"
+        "code": "048410",
+        "name": "현대바이오",
+        "std_ratio": 0.56,
+        "current_price": 6500,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "183300",
-        "name": "코미코",
-        "std_ratio": 0.44,
-        "current_price": 15870,
-        "update_date": "2026-12-12"
+        "code": "053030",
+        "name": "바이넥스",
+        "std_ratio": 0.67,
+        "current_price": 8040,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "199820",
+        "name": "제일일렉트린",
+        "std_ratio": 0.4,
+        "current_price": 6270,
+        "update_date": "2026-12-17"
     },
     {
         "code": "268280",
         "name": "미원에스씨",
-        "std_ratio": 0.61,
-        "current_price": 133400,
-        "update_date": "2026-12-12"
+        "std_ratio": 0.53,
+        "current_price": 134300,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "298020",
-        "name": "효성티앤씨",
-        "std_ratio": 0.39,
-        "current_price": 265000,
-        "update_date": "2026-12-12"
+        "code": "282330",
+        "name": "BGF리테일",
+        "std_ratio": 0.69,
+        "current_price": 140500,
+        "update_date": "2026-12-17"
     },
     {
-        "code": "443060",
-        "name": "HD현대마린솔루션",
-        "std_ratio": 0.63,
-        "current_price": 195600,
-        "update_date": "2026-12-12"
+        "code": "317330",
+        "name": "덕산테코피아",
+        "std_ratio": 0.65,
+        "current_price": 9100,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "348370",
+        "name": "엔켐",
+        "std_ratio": 0.0,
+        "current_price": 6710,
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "383310",
+        "name": "에코프로에이치엔",
+        "std_ratio": 0.5,
+        "current_price": 21000,
+        "update_date": "2026-12-17"
     }
 ]

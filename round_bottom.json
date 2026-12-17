@@ -1,34 +1,122 @@
 [
     {
-        "code": "051900",
-        "name": "LG생활건강",
-        "u_score": 46.8,
-        "current_price": 252500,
+        "code": "008930",
+        "name": "한미사이언스",
+        "u_score": 45.99,
+        "current_price": 62900,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-12"
+        "update_date": "2026-12-17"
     },
     {
-        "code": "145020",
-        "name": "휴젤",
-        "u_score": 54.94,
-        "current_price": 210000,
+        "code": "010060",
+        "name": "OCI홀딩스",
+        "u_score": 42.44,
+        "current_price": 192200,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-12"
+        "update_date": "2026-12-17"
     },
     {
-        "code": "241710",
-        "name": "코스메카코리아",
-        "u_score": 44.51,
-        "current_price": 116800,
+        "code": "014680",
+        "name": "한솔케미칼",
+        "u_score": 43.95,
+        "current_price": 194600,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-12"
+        "update_date": "2026-12-17"
     },
     {
-        "code": "293490",
-        "name": "카카오게임즈",
-        "u_score": 63.21,
-        "current_price": 12950,
+        "code": "032500",
+        "name": "케이엠더블유",
+        "u_score": 45.69,
+        "current_price": 24800,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-12"
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "085660",
+        "name": "차바이오텍",
+        "u_score": 41.94,
+        "current_price": 7950,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "095610",
+        "name": "테스",
+        "u_score": 42.21,
+        "current_price": 102100,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "171090",
+        "name": "선익시스템",
+        "u_score": 65.12,
+        "current_price": 73500,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "214370",
+        "name": "케어젠",
+        "u_score": 49.82,
+        "current_price": 28450,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "232140",
+        "name": "와이씨",
+        "u_score": 49.14,
+        "current_price": 17220,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "240810",
+        "name": "원익IPS",
+        "u_score": 54.2,
+        "current_price": 79400,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "257720",
+        "name": "실리콘투",
+        "u_score": 43.58,
+        "current_price": 30300,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "278470",
+        "name": "에이피알",
+        "u_score": 72.15,
+        "current_price": 299500,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "319660",
+        "name": "피에스케이",
+        "u_score": 63.5,
+        "current_price": 94600,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "323280",
+        "name": "태성",
+        "u_score": 49.59,
+        "current_price": 50600,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
+    },
+    {
+        "code": "403870",
+        "name": "HPSP",
+        "u_score": 54.27,
+        "current_price": 44300,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-17"
     }
 ]
