@@ -1,258 +1,218 @@
 [
     {
-        "code": "000210",
-        "name": "DL",
-        "u_score": 48.68,
-        "current_price": 48000,
+        "code": "000120",
+        "name": "CJ대한통운",
+        "u_score": 64.1,
+        "current_price": 72700,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "001430",
-        "name": "세아베스틸지주",
-        "u_score": 40.57,
-        "current_price": 40600,
+        "code": "003240",
+        "name": "태광산업",
+        "u_score": 52.91,
+        "current_price": 987000,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "001680",
-        "name": "대상",
-        "u_score": 41.72,
-        "current_price": 16760,
+        "code": "015760",
+        "name": "한국전력",
+        "u_score": 48.51,
+        "current_price": 27200,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "003030",
-        "name": "세아제강지주",
-        "u_score": 50.0,
-        "current_price": 127000,
+        "code": "035250",
+        "name": "강원랜드",
+        "u_score": 47.38,
+        "current_price": 13770,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "003090",
-        "name": "대웅",
-        "u_score": 59.87,
-        "current_price": 17530,
+        "code": "035720",
+        "name": "카카오",
+        "u_score": 44.34,
+        "current_price": 31650,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "003380",
-        "name": "하림지주",
-        "u_score": 58.9,
-        "current_price": 12510,
+        "code": "035900",
+        "name": "JYP Ent.",
+        "u_score": 41.02,
+        "current_price": 52800,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "003550",
-        "name": "LG",
-        "u_score": 47.71,
-        "current_price": 108100,
+        "code": "036570",
+        "name": "엔씨소프트",
+        "u_score": 61.27,
+        "current_price": 190600,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "005250",
-        "name": "녹십자홀딩스",
-        "u_score": 40.82,
-        "current_price": 10210,
+        "code": "041510",
+        "name": "에스엠",
+        "u_score": 45.99,
+        "current_price": 96200,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "005490",
-        "name": "POSCO홀딩스",
-        "u_score": 47.74,
-        "current_price": 279000,
+        "code": "047050",
+        "name": "포스코인터내셔널",
+        "u_score": 45.46,
+        "current_price": 58100,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "005830",
-        "name": "DB손해보험",
-        "u_score": 42.35,
-        "current_price": 175700,
+        "code": "058610",
+        "name": "에스피지",
+        "u_score": 47.81,
+        "current_price": 111900,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "005940",
-        "name": "NH투자증권",
-        "u_score": 56.11,
-        "current_price": 25500,
+        "code": "068270",
+        "name": "셀트리온",
+        "u_score": 58.67,
+        "current_price": 232000,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "006260",
-        "name": "LS",
-        "u_score": 58.95,
-        "current_price": 237500,
+        "code": "122870",
+        "name": "와이지엔터테인먼트",
+        "u_score": 56.28,
+        "current_price": 51600,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "006360",
-        "name": "GS건설",
-        "u_score": 70.64,
-        "current_price": 32500,
+        "code": "137400",
+        "name": "피엔티",
+        "u_score": 42.52,
+        "current_price": 28650,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "006800",
-        "name": "미래에셋증권",
-        "u_score": 54.81,
-        "current_price": 26450,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "009970",
-        "name": "영원무역홀딩스",
-        "u_score": 53.13,
-        "current_price": 186500,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "011200",
-        "name": "HMM",
-        "u_score": 62.4,
-        "current_price": 23850,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "012450",
-        "name": "한화에어로스페이스",
-        "u_score": 62.18,
-        "current_price": 735000,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "032830",
-        "name": "삼성생명",
-        "u_score": 41.33,
-        "current_price": 278500,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "047040",
-        "name": "대우건설",
-        "u_score": 74.9,
-        "current_price": 11930,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "053030",
-        "name": "바이넥스",
-        "u_score": 62.02,
-        "current_price": 8140,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "065350",
-        "name": "신성델타테크",
-        "u_score": 52.65,
-        "current_price": 35850,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "069260",
-        "name": "TKG휴켐스",
-        "u_score": 46.02,
-        "current_price": 11440,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "071320",
-        "name": "지역난방공사",
-        "u_score": 61.32,
-        "current_price": 69000,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "073240",
-        "name": "금호타이어",
-        "u_score": 45.19,
-        "current_price": 5220,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "095660",
-        "name": "네오위즈",
-        "u_score": 42.85,
-        "current_price": 16360,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "096530",
-        "name": "씨젠",
-        "u_score": 51.6,
-        "current_price": 26750,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "103140",
-        "name": "풍산",
-        "u_score": 59.8,
-        "current_price": 55100,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
-    },
-    {
-        "code": "138930",
-        "name": "BNK금융지주",
-        "u_score": 65.92,
-        "current_price": 13920,
-        "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
         "code": "139480",
         "name": "이마트",
-        "u_score": 42.83,
-        "current_price": 72100,
+        "u_score": 48.23,
+        "current_price": 76800,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "225570",
-        "name": "넥슨게임즈",
-        "u_score": 49.03,
-        "current_price": 7910,
+        "code": "178320",
+        "name": "서진시스템",
+        "u_score": 42.72,
+        "current_price": 38000,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "u_score": 51.96,
+        "current_price": 1588000,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "251270",
+        "name": "넷마블",
+        "u_score": 50.48,
+        "current_price": 32900,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "267250",
+        "name": "HD현대",
+        "u_score": 56.85,
+        "current_price": 157000,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
     },
     {
         "code": "271560",
         "name": "오리온",
-        "u_score": 41.69,
-        "current_price": 117000,
+        "u_score": 57.75,
+        "current_price": 119400,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
     },
     {
-        "code": "375500",
-        "name": "DL이앤씨",
-        "u_score": 40.94,
-        "current_price": 51600,
+        "code": "293490",
+        "name": "카카오게임즈",
+        "u_score": 47.08,
+        "current_price": 13470,
         "ma_status": "Bullish(5>20)",
-        "update_date": "2026-12-25"
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "304100",
+        "name": "솔트룩스",
+        "u_score": 75.06,
+        "current_price": 17950,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "352820",
+        "name": "하이브",
+        "u_score": 61.79,
+        "current_price": 190200,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "358570",
+        "name": "지아이이노베이션",
+        "u_score": 40.51,
+        "current_price": 11880,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "388720",
+        "name": "유일로보틱스",
+        "u_score": 69.02,
+        "current_price": 68400,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "450080",
+        "name": "에코프로머티",
+        "u_score": 44.95,
+        "current_price": 39700,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "450080",
+        "name": "에코프로머티",
+        "u_score": 44.95,
+        "current_price": 39700,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
+    },
+    {
+        "code": "466100",
+        "name": "클로봇",
+        "u_score": 43.0,
+        "current_price": 29300,
+        "ma_status": "Bullish(5>20)",
+        "update_date": "2026-12-31"
     }
 ]
